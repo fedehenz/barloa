@@ -228,17 +228,20 @@ const RIV=remera((c,q)=>{q('#fff',0,0,256,256);c.fillStyle='#d81e2c';for(const d
 BOC=remera((c,q)=>{q('#12357f',0,0,256,256);q('#ffc91f',0,92,256,62)}),
 TOM=remera((c,q)=>{q('#fff',0,0,256,256);for(let i=0;i<10;i++)q('#1c4fa8',i*25.6,0,12.8,256)}),
 GLO=remera((c,q)=>{q('#fff',0,0,256,256);q('#d81e2c',0,92,256,40);q('#d81e2c',0,240,256,16)}),
+LEP=remera((c,q)=>{q('#17408f',0,0,256,256);for(let i=0;i<9;i++)q(i%2?'#123474':'#1b4aa3',0,i*29,256,15);q('#fff',0,0,256,7);q('#fff',0,246,256,10);c.fillStyle='#ffd35c';for(const x of[157]){c.beginPath();for(let i=0;i<10;i++){const a=i*PI/5-PI/2,k=i%2?4:10;c.lineTo(x+Math.cos(a)*k,62+Math.sin(a)*k)}c.fill()}}),
 POL=remera((c,q)=>{q('#1b2a4d',0,0,256,256);q('#0e1830',66,50,124,190);q('#26375f',74,150,48,50);q('#26375f',134,150,48,50);q('#0a0f1f',0,238,256,18);c.fillStyle='#fff';c.textAlign='center';c.font='900 27px Nunito,Arial,sans-serif';c.fillText('POLICÍA',128,116)}),
 FRA=remera((c,q)=>{q('#17131c',0,0,256,256);c.fillStyle='#f6f2ea';c.beginPath();c.moveTo(96,0);c.lineTo(160,0);c.lineTo(136,190);c.lineTo(120,190);c.fill();c.fillStyle='#17131c';for(const y of[60,100,140])c.fillRect(126,y,5,5)});
 const GALA=remera((c,q)=>{q('#fff8ec',0,0,256,256);for(let i=0;i<60;i++)q('#e8cf8a',R()*256,R()*256,3,3);c.fillStyle='#7a1a3a';for(const d of[0,-128,128]){c.beginPath();c.moveTo(150+d,0);c.lineTo(198+d,0);c.lineTo(108+d,256);c.lineTo(60+d,256);c.fill()}c.save();c.translate(128,128);c.rotate(-1.24);c.fillStyle='#ffd98a';c.font='900 25px Nunito,Arial,sans-serif';c.textAlign='center';c.fillText('VENDIMIA',0,9);c.restore()}),
 PLAT=remera((c,q)=>{q('#aeb8c8',0,0,256,256);for(let i=0;i<700;i++)q(['#eef3fa','#8a94a8','#d3b8f0'][i%3],R()*256,R()*256,5,5);q('#1d1016',104,0,48,256)}),
 MOZ=remera((c,q)=>{q('#f4f1ea',0,0,256,256);for(let i=0;i<12;i++)q('#1d1a22',0,i*22,256,10);q('#17141c',66,92,124,164);q('#17141c',82,0,13,96);q('#17141c',161,0,13,96);q('#2b2633',98,170,60,46)}),
 MAL=remera((c,q)=>{q('#2b2340',0,0,256,256);for(let i=0;i<9;i++)q('#f4f1ea',0,i*30,256,12)}),TV=remera((c,q)=>{q('#1f3b6b',0,0,256,256);q('#fff',96,60,64,60);c.fillStyle='#d8232f';c.textAlign='center';c.font='900 50px Nunito,Arial,sans-serif';c.fillText('7',128,108)});
-const TEAMS=[{n:'la hinchada del Globo',t:GLO,k:0xd81e2c},{n:'la hinchada del Tomba',t:TOM,k:0x1c4fa8},{n:'un montón de gente de River',t:RIV,k:0xd81e2c},{n:'un montón de gente de Boca',t:BOC,k:0x12357f}],FC=new T.MeshLambertMaterial({map:GLO.map}),FS=new T.MeshLambertMaterial({color:0xd81e2c});
+const TEAMS=[{n:'la hinchada de la Lepra',t:LEP,k:0x17408f},{n:'la hinchada del Globo',t:GLO,k:0xd81e2c},{n:'la hinchada del Tomba',t:TOM,k:0x1c4fa8},{n:'un montón de gente de River',t:RIV,k:0xd81e2c},{n:'un montón de gente de Boca',t:BOC,k:0x12357f}],FC=new T.MeshLambertMaterial({map:GLO.map}),FS=new T.MeshLambertMaterial({color:0xd81e2c});
 const WHO=[{s:0xe0a57e,c:B1,m:0xe2571f,h:0x4a2c1e,x:'hippie'},{s:0xf1c9a5,c:0xb8743a,h:0xd9d4df,x:'rodete'},{s:0x8d5a3c,c:B2,m:0x2f8f8a,h:0x1d1016,x:'rulos'},{id:'reina',s:0xc98a60,c:GALA,m:0xfff8ec,h:0x40221a,x:'corona',l:'«Vengo del Acto Central, muerta de hambre»'},{s:0xf3d2b8,c:B3,m:0xf07ab0,h:0xc96a2a,x:'hippie'},{s:0xb9764f,c:0x7a5a2f,h:0x1d1016,x:'boina'},{s:0xe7b48d,c:0x5f7d3a,h:0x7a4a26,x:'profeta'},{s:0xa86f4a,c:0xc9506a,h:0x24141a,x:'largo'},{s:0xd99a72,c:0x2f7f8f,h:0x33202a,x:'casco'},
 {id:'river',s:0xf1c9a5,c:RIV,m:0xffffff,h:0x5b3a22,x:'fade',bf:[0xd81e2c,0xffffff],e:0x4a7a5a,l:'«¿Sale un lomo bien millonario?»'},
 {id:'boca',s:0xb57a52,c:BOC,m:0x12357f,h:0x17110f,x:'colita',bf:[0x12357f,0xffc91f],l:'«Uno para la mitad más uno, porfa»'},
 {id:'tomba',s:0xe0a57e,c:TOM,m:0x1c4fa8,h:0x3a2418,x:'barba',w:.05,l:'«Vengo caminando desde Godoy Cruz, maestro»'},
+{id:'lepra',s:0xc98a60,c:LEP,m:0x17408f,h:0x1d1016,x:'corto2',bf:[0x17408f,0xffffff],l:'«¡Vamo la Lepra! Vengo del Parque con un hambre…»'},
+{id:'lepra2',s:0xe7b48d,c:LEP,m:0x17408f,h:0x4a2c1e,x:'largo',bf:[0x17408f,0xffffff],l:'«Uno bien azul, digo, bien cargado»'},
 {id:'poli',s:0xc98a60,c:POL,m:0x1b2a4d,p:0x141d36,h:0x24141a,x:'poli',l:'«Buenas. ¿Todo tranquilo por acá?»'},
 {id:'globo',s:0x8d5a3c,c:GLO,m:0xd81e2c,h:0x17110f,x:'cresta',bf:[0xd81e2c,0xffffff],l:'«¡Aguante Las Heras!»'},
 {id:'rulo',s:0xe0a57e,c:PLAT,m:0xaeb8c8,p:0x1d1016,h:0x2fb8a8,x:'estrella',l:'«Una birra, un lomo y cero autógrafos»'},
@@ -473,7 +476,7 @@ const dx=w[0]-p.x,dz=w[1]-p.z,d=Math.hypot(dx,dz),s=3.7*dt;g.rotation.y=Math.ata
 for(const a of cars){const l=(a.z-p.z)*sg;if(!a.on||l<1.1||l>1.75)continue;const q=(p.x-a.g.position.x)*a.dir;if(q>-a.hl-.8&&q<(a.v||8)*1.35+a.hl){c.qt=1;return}}
 if(d<=s){p.x=w[0];p.z=w[1];c.tr.shift();if(!c.tr.length&&c.ef){c.tr=0;g.rotation.y=0;[1320,1760].forEach((f,j)=>beep(f,.16,'square',.05,j*.08));cobrar(i);return}}else{p.x+=dx/d*s;p.z+=dz/d*s}};
 const newO=()=>{const v=N[n],o={};if(R()<.85)o.mayo=1;if(R()<.75||!o.mayo)o.lechuga=1;if(v.k>2&&R()<.35)o.criolla=1;if(v.k>4&&R()<.55)o[R()<.5?'coca':'birra']=1;if(v.db&&(R()<.35||!newO.d)){o.x2=1;newO.d=1}if(v.k>5&&(R()<.35||!newO.f)){o.papas=1;newO.f=1}if(v.pt)o.pt=1+(R()*3|0);return o};
-const spawn=()=>{const v=N[n],f=[0,1,2].filter(i=>!cu[i]);if(f.length<=3-v.q||winT||(n<LAST&&served+3-f.length>=v.g))return false;const i=v.q==1?1:pick(f),u=cu.map(c=>c&&c.w),fan=fanN>0,w=fan?pick(FAN.filter(w=>!u.includes(w))):v.so?pick(WHO.filter(w=>['river','boca','tomba','globo'].includes(w.id)&&!u.includes(w)).flatMap(w=>w.id=='river'||w.id=='boca'?[w,w]:[w])):nextW(u),p=Math.max(45,v.p-(n==LAST?el/8:0)),o=fan?(fanN--,{...fanO}):newO();
+const spawn=()=>{const v=N[n],f=[0,1,2].filter(i=>!cu[i]);if(f.length<=3-v.q||winT||(n<LAST&&served+3-f.length>=v.g))return false;const i=v.q==1?1:pick(f),u=cu.map(c=>c&&c.w),fan=fanN>0,w=fan?pick(FAN.filter(w=>!u.includes(w))):v.so?pick(WHO.filter(w=>['river','boca','tomba','globo','lepra','lepra2'].includes(w.id)&&!u.includes(w)).flatMap(w=>w.id=='river'||w.id=='boca'?[w,w]:[w])):nextW(u),p=Math.max(45,v.p-(n==LAST?el/8:0)),o=fan?(fanN--,{...fanO}):newO();
 cu[i]={w,o,p,m:p,f:0,q:person(w),x:0};cu[i].q.g.position.set(CX[i]+3.5,0,-3.4);if(!fan&&n>0&&(R()<.3||!newO.t)&&w.id!='futre'){cu[i].tj=1;newO.t=1}drawC(i);ctl();beep(520,.08);if(both()&&(w.id=='river'||w.id=='boca'))say('¡Superclásico en la vereda! +50 por cada uno',3);else if(cola.length<2){cola.push([`Moza: «¿Qué va a querer, mi ${fem(w)?'shreina':'shrey'}?»`,1.7,fem(w)?'mi_reina':'mi_rey']);if(w.l)cola.push([w.l,2.3])}if(w.id=='reina'){cu.forEach(x=>{if(x)x.p=x.m});[523,659,784,1047,1319].forEach((f,j)=>beep(f,.3,'triangle',.1,j*.1));cola.unshift(['¡Llegó la Reina de la Vendimia!',2.6])}if(w.id=='rulo'){if(v.k>4){o.birra=1;delete o.coca;drawC(i)}cola.unshift(['¡Es Rulo Voltaje, leyenda del rock!',2.2])}return true};
 const leave=i=>{const c=cu[i];cu[i]=0;cuE[i].innerHTML='';flies.push({o:c.q.g,t:0,d:1.6,a:c.q.g.position.clone(),b:new T.Vector3(CX[i]-5,0,-3.6),w:1})};
 function serve(i){const c=cu[i];if(!run||!c||mode!='g'||mun||bx)return;if(c.ef){c.ef==1?efectivo(c,i):say('Fue al cajero de la farmacia, ya vuelve');return}if(!bd.m){say('¡Falta la carne!');beep(160,.2,'sawtooth',.06);return}
@@ -495,7 +498,7 @@ $('conc').onclick=()=>{dis=Math.max(0,dis-.6);beep(300,.06)};
 $('apl').onclick=()=>{if(bt<=0)return;bt-=1.6;pts+=10;noise(.07,.2,1200);hud();if(bt<=0){say('¡Temazo! La banda sigue de gira');bandOff()}};
 
 /* hinchada */
-const fansOn=()=>{fanT=20;fanN=4;const tm=TEAMS[teamI++%4];FC.map=tm.t.map;FC.needsUpdate=true;FS.color.copy(lin(tm.k));fanO=newO();delete fanO.pt;delete fanO.papas;delete fanO.x2;stT=0;step=0;nx=el+35;crowd.visible=true;crowd.k=0;say(`¡Cayó ${tm.n}! Todos piden lo mismo`,3.2,'hinchada');sp=.4};
+const fansOn=()=>{fanT=20;fanN=4;const tm=TEAMS[teamI++%TEAMS.length];FC.map=tm.t.map;FC.needsUpdate=true;FS.color.copy(lin(tm.k));fanO=newO();delete fanO.pt;delete fanO.papas;delete fanO.x2;stT=0;step=0;nx=el+35;crowd.visible=true;crowd.k=0;say(`¡Cayó ${tm.n}! Todos piden lo mismo`,3.2,'hinchada');sp=.4};
 /* municipal */
 /* movil del 7 */
 let canal=0,nc=1e9,bx=0,nxb=1e9;
@@ -545,6 +548,7 @@ const GENTE=[['reina','La Reina de la Vendimia','Llega del Acto Central con coro
 ['river','El de River','Si se cruza con la de Boca, hay superclásico y pagan más.'],
 ['boca','La de Boca','Uno para la mitad más uno. Superclásico si está el de River.'],
 ['tomba','El del Tomba','Se vino caminando desde Godoy Cruz, y con hambre.'],
+['lepra','El de la Lepra','Hincha de Independiente Rivadavia. Vino derecho desde el Parque.'],['lepra2','La de la Lepra','Azul de toda la vida. No falta a un partido ni a un lomo.'],
 ['globo','El del Globo','Hincha de Huracán Las Heras. Juega de local.'],
 ['crono','La gente del 7: el cronista','Sale en vivo desde la vereda. Mientras dura, los puntos valen doble.'],
 ['cama','La gente del 7: el camarógrafo','No habla mucho, pero te está filmando.'],
