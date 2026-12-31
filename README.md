@@ -13,6 +13,10 @@ Es un homenaje hecho por un hincha de los lomos. No es oficial del local, ni de 
 
 Los cinco temas están en `musica/` y los hizo Federico con Suno. Para cambiar uno, reemplazá el MP3 con el mismo nombre. Si un archivo falta, suena una versión generada por código.
 
+## Voces
+
+Las frases están en `voces/`. La lista `VOZ` de `index.html` tiene, para cada momento, el archivo, su duración y el texto del cartel. Si hay varias, el juego elige una.
+
 ## Ranking
 
 La clave que aparece en el código es pública a propósito: solo permite leer el ranking y sumar puntajes posibles. Para borrar un nombre o un puntaje, entrá a la tabla `puntajes` en Supabase.
