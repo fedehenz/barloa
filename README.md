@@ -15,7 +15,7 @@ Los cinco temas están en `musica/` y los hizo Federico con Suno. Para cambiar u
 
 ## Voces
 
-Las frases están en `voces/`. La lista `VOZ` de `index.html` tiene, para cada momento, el archivo, su duración y el texto del cartel. Si hay varias, el juego elige una.
+Las frases están en `voces/`. La lista `VOZ` de `index.html` tiene, para cada momento, el archivo, su duración y el texto del cartel. Si hay varias, el juego elige una. `espera_papas` está libre para grabar «¿Me esperan, que busco papas?».
 
 ## Ranking
 
